@@ -1,0 +1,41 @@
+{
+  "generatedAt": "2026-12-03T15:30:55.449055+00:00",
+  "decks": [
+    {
+      "id": "chuong-1",
+      "title": "Chương 1",
+      "slot": "chapter_1",
+      "file": "/data/chuong-1.json",
+      "sourceFileName": "lịch sử Đảng_chuong 1.docx",
+      "questionCount": 255,
+      "updatedAt": "2026-12-03T15:30:55.449055+00:00"
+    },
+    {
+      "id": "chuong-2",
+      "title": "Chương 2",
+      "slot": "chapter_2",
+      "file": "/data/chuong-2.json",
+      "sourceFileName": "lịch sử Đảng_chuong 2.docx",
+      "questionCount": 100,
+      "updatedAt": "2026-12-03T15:30:55.449055+00:00"
+    },
+    {
+      "id": "chuong-3",
+      "title": "Chương 3",
+      "slot": "chapter_3",
+      "file": "/data/chuong-3.json",
+      "sourceFileName": "lịch sử Đảng_chuong 3.docx",
+      "questionCount": 137,
+      "updatedAt": "2026-12-03T15:30:55.449055+00:00"
+    },
+    {
+      "id": "mixed-all",
+      "title": "Tổng hợp LMS (Trộn 3 chương)",
+      "slot": "mixed",
+      "file": "/data/mixed-all.json",
+      "sourceFileName": "lịch sử Đảng_lms.docx",
+      "questionCount": 82,
+      "updatedAt": "2026-12-03T15:30:55.449055+00:00"
+    }
+  ]
+}

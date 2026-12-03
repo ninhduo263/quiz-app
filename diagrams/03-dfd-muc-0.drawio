@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mxfile host="app.diagrams.net" agent="Antigravity System Designer" version="24.7.17" type="device">
+  <diagram id="page-1" name="DFD Mức 0">
+    <mxGraphModel dx="1422" dy="798" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1740" pageHeight="1020" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="2" value="&lt;b style='font-size:16px'&gt;SƠ ĐỒ LUỒNG DỮ LIỆU MỨC 0 (DFD LEVEL 0 - MỨC ĐỈNH)&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:11px;color:#475569'&gt;Phân rã Hệ thống thành 5 tiến trình chính và 4 kho dữ liệu IndexedDB/JSON cân bằng với Mức Ngữ cảnh&lt;/span&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="40" y="15" width="1660" height="46" as="geometry"/>
+        </mxCell>
+        <mxCell id="3" value="&lt;b style='font-size:13px'&gt;NGƯỜI QUẢN LÝ HỌC LIỆU&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:11px;color:#4338CA'&gt;(Cập nhật đề .docx)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EEF2FF;strokeColor=#4338CA;fontColor=#1E1B4B;fontFamily=Helvetica;strokeWidth=2;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="50" y="80" width="210" height="130" as="geometry"/>
+        </mxCell>
+        <mxCell id="4" value="&lt;b style='font-size:13px'&gt;NGƯỜI HỌC&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:11px;color:#4338CA'&gt;(Sinh viên ôn thi)&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EEF2FF;strokeColor=#4338CA;fontColor=#1E1B4B;fontFamily=Helvetica;strokeWidth=2;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="50" y="260" width="210" height="690" as="geometry"/>
+        </mxCell>
+        <mxCell id="5" value="&lt;div style='border-bottom:1px solid #93C5FD;padding-bottom:3px;margin-bottom:4px;font-weight:bold;color:#1D4ED8;font-size:12px'&gt;1.0&lt;/div&gt;&lt;div style='font-weight:bold;font-size:12px;color:#0F172A;padding:0 6px'&gt;Quản lý Bộ đề &amp;&lt;br&gt;Chuẩn hóa Học liệu&lt;/div&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1D4ED8;fontColor=#0F172A;fontFamily=Helvetica;strokeWidth=1.8;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="590" y="80" width="270" height="130" as="geometry"/>
+        </mxCell>
+        <mxCell id="6" value="&lt;div style='border-bottom:1px solid #93C5FD;padding-bottom:3px;margin-bottom:4px;font-weight:bold;color:#1D4ED8;font-size:12px'&gt;2.0&lt;/div&gt;&lt;div style='font-weight:bold;font-size:12px;color:#0F172A;padding:0 6px'&gt;Luyện tập&lt;br&gt;Trắc nghiệm&lt;/div&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1D4ED8;fontColor=#0F172A;fontFamily=Helvetica;strokeWidth=1.8;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="590" y="260" width="270" height="130" as="geometry"/>
+        </mxCell>
+        <mxCell id="7" value="&lt;div style='border-bottom:1px solid #93C5FD;padding-bottom:3px;margin-bottom:4px;font-weight:bold;color:#1D4ED8;font-size:12px'&gt;3.0&lt;/div&gt;&lt;div style='font-weight:bold;font-size:12px;color:#0F172A;padding:0 6px'&gt;Thi thử&lt;br&gt;Bấm giờ&lt;/div&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1D4ED8;fontColor=#0F172A;fontFamily=Helvetica;strokeWidth=1.8;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="590" y="440" width="270" height="130" as="geometry"/>
+        </mxCell>
+        <mxCell id="8" value="&lt;div style='border-bottom:1px solid #93C5FD;padding-bottom:3px;margin-bottom:4px;font-weight:bold;color:#1D4ED8;font-size:12px'&gt;4.0&lt;/div&gt;&lt;div style='font-weight:bold;font-size:12px;color:#0F172A;padding:0 6px'&gt;Ôn tập Câu sai &amp;&lt;br&gt;Thống kê Tiến độ&lt;/div&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1D4ED8;fontColor=#0F172A;fontFamily=Helvetica;strokeWidth=1.8;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="590" y="630" width="270" height="130" as="geometry"/>
+        </mxCell>
+        <mxCell id="9" value="&lt;div style='border-bottom:1px solid #93C5FD;padding-bottom:3px;margin-bottom:4px;font-weight:bold;color:#1D4ED8;font-size:12px'&gt;5.0&lt;/div&gt;&lt;div style='font-weight:bold;font-size:12px;color:#0F172A;padding:0 6px'&gt;Tra cứu Câu hỏi &amp;&lt;br&gt;Sao lưu Dữ liệu&lt;/div&gt;" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1D4ED8;fontColor=#0F172A;fontFamily=Helvetica;strokeWidth=1.8;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="590" y="820" width="270" height="130" as="geometry"/>
+        </mxCell>
+        <mxCell id="10" value="Kho Bộ đề (Decks)" style="shape=partialRectangle;top=1;bottom=1;left=1;right=0;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#B45309;fontColor=#78350F;fontFamily=Helvetica;strokeWidth=1.8;align=left;verticalAlign=middle;spacingLeft=48;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1340" y="90" width="300" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="11" value="D1" style="shape=partialRectangle;top=0;bottom=0;left=0;right=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#B45309;fontColor=#92400E;fontFamily=Helvetica;strokeWidth=1.5;align=center;verticalAlign=middle;fontSize=12;fontStyle=1;connectable=0;" vertex="1" parent="10">
+          <mxGeometry x="0" y="0" width="40" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="12" value="Ngân hàng Câu hỏi (Questions)" style="shape=partialRectangle;top=1;bottom=1;left=1;right=0;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#B45309;fontColor=#78350F;fontFamily=Helvetica;strokeWidth=1.8;align=left;verticalAlign=middle;spacingLeft=48;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1340" y="280" width="300" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="13" value="D2" style="shape=partialRectangle;top=0;bottom=0;left=0;right=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#B45309;fontColor=#92400E;fontFamily=Helvetica;strokeWidth=1.5;align=center;verticalAlign=middle;fontSize=12;fontStyle=1;connectable=0;" vertex="1" parent="12">
+          <mxGeometry x="0" y="0" width="40" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="14" value="Tiến độ &amp; Câu sai (UserMastery)" style="shape=partialRectangle;top=1;bottom=1;left=1;right=0;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#B45309;fontColor=#78350F;fontFamily=Helvetica;strokeWidth=1.8;align=left;verticalAlign=middle;spacingLeft=48;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1340" y="565" width="300" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="15" value="D3" style="shape=partialRectangle;top=0;bottom=0;left=0;right=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#B45309;fontColor=#92400E;fontFamily=Helvetica;strokeWidth=1.5;align=center;verticalAlign=middle;fontSize=12;fontStyle=1;connectable=0;" vertex="1" parent="14">
+          <mxGeometry x="0" y="0" width="40" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="16" value="Lịch sử Thi thử (ExamHistory)" style="shape=partialRectangle;top=1;bottom=1;left=1;right=0;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#B45309;fontColor=#78350F;fontFamily=Helvetica;strokeWidth=1.8;align=left;verticalAlign=middle;spacingLeft=48;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1340" y="775" width="300" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="17" value="D4" style="shape=partialRectangle;top=0;bottom=0;left=0;right=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#B45309;fontColor=#92400E;fontFamily=Helvetica;strokeWidth=1.5;align=center;verticalAlign=middle;fontSize=12;fontStyle=1;connectable=0;" vertex="1" parent="16">
+          <mxGeometry x="0" y="0" width="40" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="18" value="File .docx &amp; Yêu cầu quản lý đề" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;exitX=1.0;exitY=0.2923;exitDx=0;exitDy=0;entryX=0.0;entryY=0.2923;entryDx=0;entryDy=0;endArrow=block;endFill=1;strokeColor=#334155;strokeWidth=1.4;fontFamily=Helvetica;fontSize=11;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="3" target="5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="19" value="Kết quả bóc tách &amp; Đối chiếu ID" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;exitX=0.0;exitY=0.7231;exitDx=0;exitDy=0;entryX=1.0;entryY=0.7231;entryDx=0;entryDy=0;endArrow=block;endFill=1;strokeColor=#334155;strokeWidth=1.4;fontFamily=Helvetica;fontSize=11;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="5" target="3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="20" value="Chọn chặng, Đáp án &amp; Gắn sao" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;exitX=1.0;exitY=0.0551;exitDx=0;exitDy=0;entryX=0.0;entryY=0.2923;entryDx=0;entryDy=0;endArrow=block;endFill=1;strokeColor=#334155;strokeWidth=1.4;fontFamily=Helvetica;fontSize=11;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="4" target="6">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="21" value="Câu hỏi &amp; Phản hồi Đúng/Sai" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;exitX=0.0;exitY=0.7231;exitDx=0;exitDy=0;entryX=1.0;entryY=0.1362;entryDx=0;entryDy=0;endArrow=block;endFill=1;strokeColor=#334155;strokeWidth=1.4;fontFamily=Helvetica;fontSize=11;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="6" target="4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="22" value="Cấu hình đề thi &amp; Bài làm nộp" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;exitX=1.0;exitY=0.3159;exitDx=0;exitDy=0;entryX=0.0;entryY=0.2923;entryDx=0;entryDy=0;endArrow=block;endFill=1;strokeColor=#334155;strokeWidth=1.4;fontFamily=Helvetica;fontSize=11;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="4" target="7">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="23" value="Đề thi đếm ngược &amp; Điểm hệ 10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;exitX=0.0;exitY=0.7231;exitDx=0;exitDy=0;entryX=1.0;entryY=0.3971;entryDx=0;entryDy=0;endArrow=block;endFill=1;strokeColor=#334155;strokeWidth=1.4;fontFamily=Helvetica;fontSize=11;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="7" target="4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="24" value="Yêu cầu ôn câu sai / Xem tiến độ" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;exitX=1.0;exitY=0.5913;exitDx=0;exitDy=0;entryX=0.0;entryY=0.2923;entryDx=0;entryDy=0;endArrow=block;endFill=1;strokeColor=#334155;strokeWidth=1.4;fontFamily=Helvetica;fontSize=11;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="4" target="8">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="25" value="Sổ tay câu sai &amp; Biểu đồ chương" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;exitX=0.0;exitY=0.7231;exitDx=0;exitDy=0;entryX=1.0;entryY=0.6725;entryDx=0;entryDy=0;endArrow=block;endFill=1;strokeColor=#334155;strokeWidth=1.4;fontFamily=Helvetica;fontSize=11;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="8" target="4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="26" value="Từ khóa tìm kiếm / File khôi phục" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;exitX=1.0;exitY=0.8667;exitDx=0;exitDy=0;entryX=0.0;entryY=0.2923;entryDx=0;entryDy=0;endArrow=block;endFill=1;strokeColor=#334155;strokeWidth=1.4;fontFamily=Helvetica;fontSize=11;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="4" target="9">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="27" value="Kết quả tra cứu / File sao lưu" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;exitX=0.0;exitY=0.7231;exitDx=0;exitDy=0;entryX=1.0;entryY=0.9478;entryDx=0;entryDy=0;endArrow=block;endFill=1;strokeColor=#334155;strokeWidth=1.4;fontFamily=Helvetica;fontSize=11;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="9" target="4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="28" value="Thông tin bộ đề (Chương 1..3, Trộn)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;exitX=1.0;exitY=0.3077;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;endArrow=block;endFill=1;strokeColor=#334155;strokeWidth=1.4;fontFamily=Helvetica;fontSize=11;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="5" target="10">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="29" value="Câu hỏi chuẩn hóa (canonicalId)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;exitX=1.0;exitY=0.7308;exitDx=0;exitDy=0;entryX=0.0;entryY=0.2333;entryDx=0;entryDy=0;endArrow=block;endFill=1;strokeColor=#334155;strokeWidth=1.4;fontFamily=Helvetica;fontSize=11;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="5" target="12">
+          <mxGeometry relative="1" as="geometry" x="-0.35">
+            <Array as="points">
+              <mxPoint x="1270" y="175"/>
+              <mxPoint x="1270" y="294"/>
+            </Array>
+            <mxPoint x="0" y="-11" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="30" value="Danh sách câu hỏi theo chặng" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;exitX=0.0;exitY=0.5333;exitDx=0;exitDy=0;entryX=1.0;entryY=0.4;entryDx=0;entryDy=0;endArrow=block;endFill=1;strokeColor=#334155;strokeWidth=1.4;fontFamily=Helvetica;fontSize=11;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="12" target="6">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="31" value="Cập nhật đúng/sai &amp; Gắn sao" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;exitX=1.0;exitY=0.7692;exitDx=0;exitDy=0;entryX=0.0;entryY=0.2167;entryDx=0;entryDy=0;endArrow=block;endFill=1;strokeColor=#334155;strokeWidth=1.4;fontFamily=Helvetica;fontSize=11;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="6" target="14">
+          <mxGeometry relative="1" as="geometry" x="-0.48">
+            <Array as="points">
+              <mxPoint x="1210" y="360"/>
+              <mxPoint x="1210" y="578"/>
+            </Array>
+            <mxPoint x="0" y="-11" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="32" value="Ngân hàng câu hỏi sinh đề" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;exitX=0.0;exitY=0.8;exitDx=0;exitDy=0;entryX=1.0;entryY=0.2154;entryDx=0;entryDy=0;endArrow=block;endFill=1;strokeColor=#334155;strokeWidth=1.4;fontFamily=Helvetica;fontSize=11;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="12" target="7">
+          <mxGeometry relative="1" as="geometry" x="0.45">
+            <Array as="points">
+              <mxPoint x="1010" y="328"/>
+              <mxPoint x="1010" y="468"/>
+            </Array>
+            <mxPoint x="0" y="-11" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="33" value="Ghi nhận câu làm sai khi thi" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;endArrow=block;endFill=1;strokeColor=#334155;strokeWidth=1.4;fontFamily=Helvetica;fontSize=11;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="7" target="14">
+          <mxGeometry relative="1" as="geometry" x="-0.35">
+            <Array as="points">
+              <mxPoint x="1130" y="505"/>
+              <mxPoint x="1130" y="595"/>
+            </Array>
+            <mxPoint x="0" y="-11" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="34" value="Lưu kết quả &amp; Chi tiết bài thi" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;exitX=1.0;exitY=0.8077;exitDx=0;exitDy=0;entryX=0.7;entryY=0.0;entryDx=0;entryDy=0;endArrow=block;endFill=1;strokeColor=#334155;strokeWidth=1.4;fontFamily=Helvetica;fontSize=11;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="7" target="16">
+          <mxGeometry relative="1" as="geometry" x="-0.62">
+            <Array as="points">
+              <mxPoint x="1675" y="545"/>
+              <mxPoint x="1675" y="750"/>
+              <mxPoint x="1550" y="750"/>
+            </Array>
+            <mxPoint x="0" y="-11" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="35" value="Đọc câu hay sai &amp; Chuỗi đúng" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;exitX=0.0;exitY=0.7833;exitDx=0;exitDy=0;entryX=1.0;entryY=0.2154;entryDx=0;entryDy=0;endArrow=block;endFill=1;strokeColor=#334155;strokeWidth=1.4;fontFamily=Helvetica;fontSize=11;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="14" target="8">
+          <mxGeometry relative="1" as="geometry" x="0.45">
+            <Array as="points">
+              <mxPoint x="1130" y="612"/>
+              <mxPoint x="1130" y="658"/>
+            </Array>
+            <mxPoint x="0" y="-11" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="36" value="Cập nhật trạng thái thoát sổ tay" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1.0;entryDx=0;entryDy=0;endArrow=block;endFill=1;strokeColor=#334155;strokeWidth=1.4;fontFamily=Helvetica;fontSize=11;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="8" target="14">
+          <mxGeometry relative="1" as="geometry" x="-0.25">
+            <Array as="points">
+              <mxPoint x="1490" y="695"/>
+            </Array>
+            <mxPoint x="0" y="-11" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="37" value="Số liệu lịch sử điểm thi" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;exitX=0.0;exitY=0.2833;exitDx=0;exitDy=0;entryX=1.0;entryY=0.8077;entryDx=0;entryDy=0;endArrow=block;endFill=1;strokeColor=#334155;strokeWidth=1.4;fontFamily=Helvetica;fontSize=11;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="16" target="8">
+          <mxGeometry relative="1" as="geometry" x="0.45">
+            <Array as="points">
+              <mxPoint x="1060" y="792"/>
+              <mxPoint x="1060" y="735"/>
+            </Array>
+            <mxPoint x="0" y="-11" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="38" value="Sao lưu / Khôi phục lịch sử &amp; tiến độ" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;exitX=1.0;exitY=0.3077;exitDx=0;exitDy=0;entryX=0.0;entryY=0.7167;entryDx=0;entryDy=0;endArrow=block;endFill=1;strokeColor=#334155;strokeWidth=1.4;fontFamily=Helvetica;fontSize=11;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="9" target="16">
+          <mxGeometry relative="1" as="geometry" x="-0.3">
+            <Array as="points">
+              <mxPoint x="1150" y="860"/>
+              <mxPoint x="1150" y="818"/>
+            </Array>
+            <mxPoint x="0" y="-11" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="39" value="Dữ liệu câu hỏi &amp; đáp án để tra cứu" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;exitX=0.8667;exitY=0.0;exitDx=0;exitDy=0;entryX=1.0;entryY=0.7692;entryDx=0;entryDy=0;endArrow=block;endFill=1;strokeColor=#334155;strokeWidth=1.4;fontFamily=Helvetica;fontSize=11;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="12" target="9">
+          <mxGeometry relative="1" as="geometry" x="0.72">
+            <Array as="points">
+              <mxPoint x="1600" y="255"/>
+              <mxPoint x="1705" y="255"/>
+              <mxPoint x="1705" y="920"/>
+            </Array>
+            <mxPoint x="0" y="-11" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

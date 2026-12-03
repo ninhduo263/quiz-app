@@ -1,0 +1,9 @@
+services:
+  lsd-quiz-web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: lsd-quiz-web
+    ports:
+      - "8080:80"
+    restart: unless-stopped
